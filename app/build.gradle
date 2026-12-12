@@ -19,3 +19,7 @@ android {
         targetCompatibility JavaVersion.VERSION_8
     }
 }
+compileOptions {
+    sourceCompatibility JavaVersion.VERSION_8
+    targetCompatibility JavaVersion.VERSION_8
+}
